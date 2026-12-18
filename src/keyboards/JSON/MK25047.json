@@ -46,7 +46,7 @@
     {"name": "Screen Enable",  "title": "Screen Enable",  "shortName": "ScrEN"},
     {"name": "Screen Time",  "title": "Screen Time",  "shortName": "ScrTime"},
 
-    {"name": "Qwerty",  "title": "Qwerty",  "shortName": "QW"},
+    {"name": "Default",  "title": "Default",  "shortName": "DEF"},
     {"name": "Rain",  "title": "Rain",  "shortName": "RAIN"},
     {"name": "Jupiter",  "title": "Jupiter",  "shortName": "JUP"}
   ],

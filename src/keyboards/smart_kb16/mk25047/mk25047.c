@@ -1852,10 +1852,10 @@ bool process_record_kb(uint16_t keycode, keyrecord_t* record) {
     }
 
     // qwor part start
-    if (keycode == QW) {
+    if (keycode == DEF) {
         if (record->event.pressed) {
             tap_code16(A(S(KC_1)));
-            layer_move(_QWERTY);
+            layer_move(_DEFAULT);
         }
     }
     if (keycode == RN) {

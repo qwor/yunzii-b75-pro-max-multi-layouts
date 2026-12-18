@@ -17,7 +17,7 @@
 #pragma once
 #define     AP_RGB_TEST            0x81             // RGB测试
 /*Keyboard Mapping Layer Config*/
-#define DYNAMIC_KEYMAP_LAYER_COUNT 5
+#define DYNAMIC_KEYMAP_LAYER_COUNT 6
 /*UART Config*/
 #define SERIAL_DRIVER SD1
 #define SD1_TX_PAL_MODE PAL_MODE_ALTERNATE_PUSHPULL

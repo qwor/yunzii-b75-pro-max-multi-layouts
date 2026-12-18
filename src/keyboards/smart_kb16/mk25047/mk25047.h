@@ -52,7 +52,7 @@ enum custom_keycodes {
     SCR_EN,
     SCR_TIM,
 
-    QW,
+    DEF,
     RN,
     JP
 };
@@ -82,8 +82,9 @@ void key_debounce(void);
 
 
 // Layers
-#define _RAIN 0
-#define _JUPITER 1
-#define _SH_JUPITER 2
-#define _QWERTY 3
-#define _FN 4
+#define _DEFAULT 0
+#define _RAIN 1
+#define _JUPITER 2
+#define _SH_JUPITER 3
+#define _QWERTY 4
+#define _FN 5
